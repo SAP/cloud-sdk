@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunksap_cloud_sdk_documentation)?globalThis.webpackChunksap_cloud_sdk_documentation:globalThis.webpackChunksap_cloud_sdk_documentation=[]).push([[36883],{36883(a,s,o){o.d(s,{createInfoServices:()=>c.v});var c=o(66744);o(80184)}}]);
